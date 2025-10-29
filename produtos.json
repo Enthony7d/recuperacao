@@ -1,0 +1,23 @@
+[
+  { "nome": "Caixa de Bombom", "preco": 12.00, "tipo": "Alimento" },
+  { "nome": "Refrigerante", "preco": 8.50, "tipo": "Bebida" },
+  { "nome": "Arroz 5kg", "preco": 22.00, "tipo": "Alimento" },
+  { "nome": "Feijão 1kg", "preco": 7.00, "tipo": "Alimento" },
+  { "nome": "Chocolate", "preco": 5.50, "tipo": "Doce" },
+  { "nome": "Sabonete", "preco": 2.50, "tipo": "Higiene" },
+  { "nome": "Shampoo", "preco": 15.00, "tipo": "Higiene" },
+  { "nome": "Detergente", "preco": 3.00, "tipo": "Limpeza" },
+  { "nome": "Macarrão", "preco": 6.00, "tipo": "Alimento" },
+  { "nome": "Leite", "preco": 4.50, "tipo": "Bebida" },
+  { "nome": "Cereal", "preco": 10.00, "tipo": "Alimento" },
+  { "nome": "Biscoito", "preco": 4.00, "tipo": "Alimento" },
+  { "nome": "Água Mineral", "preco": 2.00, "tipo": "Bebida" },
+  { "nome": "Café 500g", "preco": 14.00, "tipo": "Alimento" },
+  { "nome": "Papel Higiênico", "preco": 10.00, "tipo": "Higiene" },
+  { "nome": "Sabão em Pó", "preco": 18.00, "tipo": "Limpeza" },
+  { "nome": "Creme Dental", "preco": 6.50, "tipo": "Higiene" },
+  { "nome": "Suco Natural", "preco": 9.00, "tipo": "Bebida" },
+  { "nome": "Queijo Mussarela", "preco": 25.00, "tipo": "Alimento" },
+  { "nome": "Presunto", "preco": 22.00, "tipo": "Alimento" }
+  
+]
